@@ -1,0 +1,246 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Gradient backgrounds -->
+    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0f172a"/>
+      <stop offset="50%" style="stop-color:#1e293b"/>
+      <stop offset="100%" style="stop-color:#0f172a"/>
+    </linearGradient>
+    
+    <linearGradient id="textGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#60a5fa"/>
+      <stop offset="50%" style="stop-color:#a78bfa"/>
+      <stop offset="100%" style="stop-color:#f472b6"/>
+    </linearGradient>
+    
+    <linearGradient id="subtitleGradient" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#94a3b8"/>
+      <stop offset="100%" style="stop-color:#64748b"/>
+    </linearGradient>
+    
+    <!-- Animated gradient for flowing effect -->
+    <linearGradient id="flowGradient" x1="0%" y1="0%" x2="100%" y2="0%" gradientTransform="rotate(45)">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:0.3">
+        <animate attributeName="offset" values="-1;1;-1" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="50%" style="stop-color:#8b5cf6;stop-opacity:0.5">
+        <animate attributeName="offset" values="-0.5;1.5;-0.5" dur="8s" repeatCount="indefinite"/>
+      </stop>
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:0.3">
+        <animate attributeName="offset" values="0;2;0" dur="8s" repeatCount="indefinite"/>
+      </stop>
+    </linearGradient>
+    
+    <!-- Radial gradient for glow effects -->
+    <radialGradient id="glow1" cx="20%" cy="30%" r="50%">
+      <stop offset="0%" style="stop-color:#0ea5e9;stop-opacity:0.4"/>
+      <stop offset="100%" style="stop-color:#0ea5e9;stop-opacity:0"/>
+      <animate attributeName="cx" values="20%;80%;20%" dur="12s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="30%;70%;30%" dur="15s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="glow2" cx="80%" cy="70%" r="40%">
+      <stop offset="0%" style="stop-color:#8b5cf6;stop-opacity:0.3"/>
+      <stop offset="100%" style="stop-color:#8b5cf6;stop-opacity:0"/>
+      <animate attributeName="cx" values="80%;20%;80%" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="70%;30%;70%" dur="13s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <radialGradient id="glow3" cx="50%" cy="50%" r="30%">
+      <stop offset="0%" style="stop-color:#ec4899;stop-opacity:0.2"/>
+      <stop offset="100%" style="stop-color:#ec4899;stop-opacity:0"/>
+      <animate attributeName="cx" values="50%;90%;10%;50%" dur="14s" repeatCount="indefinite"/>
+      <animate attributeName="cy" values="50%;10%;90%;50%" dur="11s" repeatCount="indefinite"/>
+    </radialGradient>
+    
+    <!-- Particle animation -->
+    <filter id="blur" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="1" result="blur"/>
+    </filter>
+  </defs>
+  
+  <!-- Background -->
+  <rect width="1200" height="300" fill="url(#bgGradient)"/>
+  
+  <!-- Animated background glows -->
+  <ellipse cx="240" cy="90" rx="300" ry="200" fill="url(#glow1)" filter="url(#blur)"/>
+  <ellipse cx="960" cy="210" rx="250" ry="180" fill="url(#glow2)" filter="url(#blur)"/>
+  <ellipse cx="600" cy="150" rx="200" ry="150" fill="url(#glow3)" filter="url(#blur)"/>
+  
+  <!-- Flowing grid lines -->
+  <g stroke="url(#flowGradient)" stroke-width="0.5" opacity="0.4">
+    <line x1="0" y1="50" x2="1200" y2="50">
+      <animate attributeName="x1" values="0;-1200;0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;0;1200" dur="20s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="120" x2="1200" y2="120">
+      <animate attributeName="x1" values="0;1200;0" dur="25s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;2400;1200" dur="25s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="190" x2="1200" y2="190">
+      <animate attributeName="x1" values="0;-1200;0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;0;1200" dur="18s" repeatCount="indefinite"/>
+    </line>
+    <line x1="0" y1="260" x2="1200" y2="260">
+      <animate attributeName="x1" values="0;1200;0" dur="22s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="1200;2400;1200" dur="22s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Vertical flow lines -->
+  <g stroke="url(#flowGradient)" stroke-width="0.5" opacity="0.3">
+    <line x1="200" y1="0" x2="200" y2="300">
+      <animate attributeName="y1" values="0;-300;0" dur="15s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;0;300" dur="15s" repeatCount="indefinite"/>
+    </line>
+    <line x1="500" y1="0" x2="500" y2="300">
+      <animate attributeName="y1" values="0;300;0" dur="18s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;600;300" dur="18s" repeatCount="indefinite"/>
+    </line>
+    <line x1="800" y1="0" x2="800" y2="300">
+      <animate attributeName="y1" values="0;-300;0" dur="16s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;0;300" dur="16s" repeatCount="indefinite"/>
+    </line>
+    <line x1="1100" y1="0" x2="1100" y2="300">
+      <animate attributeName="y1" values="0;300;0" dur="20s" repeatCount="indefinite"/>
+      <animate attributeName="y2" values="300;600;300" dur="20s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Floating currency symbols and particles -->
+  <g font-size="24" fill="url(#textGradient)" opacity="0.6" font-family="system-ui, sans-serif">
+    <text x="100" y="80">💱</text>
+    <text x="1100" y="120">💲</text>
+    <text x="150" y="250">💶</text>
+    <text x="1050" y="200">💷</text>
+    <text x="300" y="40">💴</text>
+    <text x="900" y="280">💵</text>
+    <text x="50" y="180">🪙</text>
+    <text x="1150" y="60">💰</text>
+    
+    <animateTransform attributeName="transform" type="translate" 
+      values="0,0; 20,-10; -15,15; 10,-5; 0,0" dur="8s" repeatCount="indefinite"/>
+  </g>
+  
+  <!-- More floating particles -->
+  <g fill="#60a5fa" opacity="0.5">
+    <circle r="3" cx="200" cy="60">
+      <animate attributeName="cy" values="60;40;80;60" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="200;220;180;200" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;1;4;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" cx="400" cy="100">
+      <animate attributeName="cy" values="100;80;120;100" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="400;410;390;400" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;0.5;3;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="4" cx="600" cy="200">
+      <animate attributeName="cy" values="200;180;220;200" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="600;615;585;600" dur="8s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="4;2;5;4" dur="5s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" cx="800" cy="50">
+      <animate attributeName="cy" values="50;30;70;50" dur="4s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="800;810;790;800" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;1;3;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" cx="1000" cy="180">
+      <animate attributeName="cy" values="180;160;200;180" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="1000;1015;985;1000" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;1.5;4;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="2" cx="300" cy="260">
+      <animate attributeName="cy" values="260;240;280;260" dur="5s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="300;310;290;300" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="2;0.5;3;2" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle r="3" cx="900" cy="280">
+      <animate attributeName="cy" values="280;260;290;280" dur="6s" repeatCount="indefinite"/>
+      <animate attributeName="cx" values="900;912;888;900" dur="7s" repeatCount="indefinite"/>
+      <animate attributeName="r" values="3;1.5;4;3" dur="4s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  
+  <!-- Decorative geometric shapes with animation -->
+  <g fill="none" stroke="url(#textGradient)" stroke-width="1.5" opacity="0.3">
+    <rect x="150" y="40" width="80" height="80" rx="8">
+      <animateTransform attributeName="transform" type="rotate" values="0 190 80; 360 190 80" dur="20s" repeatCount="indefinite"/>
+    </rect>
+    <circle cx="1050" cy="70" r="40">
+      <animate attributeName="r" values="40;50;40" dur="4s" repeatCount="indefinite"/>
+    </circle>
+    <polygon points="600,30 620,70 580,70">
+      <animateTransform attributeName="transform" type="rotate" values="0 600 50; -360 600 50" dur="15s" repeatCount="indefinite"/>
+    </polygon>
+  </g>
+  
+  <!-- Title - FOREGROUND -->
+  <text x="600" y="135" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="48" 
+        font-weight="800" 
+        text-anchor="middle" 
+        fill="url(#textGradient)"
+        dominant-baseline="middle"
+        letter-spacing="0.5px"
+        paint-order="stroke fill"
+        stroke="rgba(15,23,42,0.8)"
+        stroke-width="2">
+    Awesome Multi-Currency Settlement &amp; FX
+  </text>
+  
+  <!-- Subtitle - FOREGROUND -->
+  <text x="600" y="190" 
+        font-family="system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" 
+        font-size="20" 
+        font-weight="400" 
+        text-anchor="middle" 
+        fill="url(#subtitleGradient)"
+        dominant-baseline="middle"
+        letter-spacing="1px"
+        opacity="0.95">
+    Curated SaaS Platforms &amp; Open-Source Projects for Cross-Border Payments, Multi-Currency Ledgers &amp; Treasury Settlement
+  </text>
+  
+  <!-- Decorative accent line under title -->
+  <g stroke="url(#textGradient)" stroke-width="3" stroke-linecap="round">
+    <line x1="400" y1="160" x2="800" y2="160" opacity="0.6">
+      <animate attributeName="stroke-dashoffset" values="400;0;-400" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="stroke-dasharray" values="0,400; 200,200; 400,0" dur="3s" repeatCount="indefinite"/>
+    </line>
+  </g>
+  
+  <!-- Badge-style indicators -->
+  <g font-family="system-ui, sans-serif" font-size="12" font-weight="600">
+    <!-- Badge 1 -->
+    <g transform="translate(200, 240)">
+      <rect x="-50" y="-12" width="100" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="4" text-anchor="middle" fill="#60a5fa" dominant-baseline="middle">10 SaaS</text>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Badge 2 -->
+    <g transform="translate(450, 240)">
+      <rect x="-65" y="-12" width="130" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="4" text-anchor="middle" fill="#a78bfa" dominant-baseline="middle">20+ Open Source</text>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Badge 3 -->
+    <g transform="translate(700, 240)">
+      <rect x="-65" y="-12" width="130" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="4" text-anchor="middle" fill="#f472b6" dominant-baseline="middle">FX &amp; Treasury</text>
+      <animate attributeName="opacity" values="1;0.5;1" dur="2s" repeatCount="indefinite"/>
+    </g>
+    
+    <!-- Badge 4 -->
+    <g transform="translate(950, 240)">
+      <rect x="-55" y="-12" width="110" height="24" rx="12" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+      <text x="0" y="4" text-anchor="middle" fill="#34d399" dominant-baseline="middle">Updated 2026</text>
+      <animate attributeName="opacity" values="0.5;1;0.5" dur="2s" repeatCount="indefinite"/>
+    </g>
+  </g>
+  
+  <!-- Subtle border -->
+  <rect x="2" y="2" width="1196" height="296" fill="none" stroke="#334155" stroke-width="2" rx="8"/>
+</svg>
