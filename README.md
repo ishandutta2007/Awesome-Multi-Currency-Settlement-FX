@@ -42,7 +42,7 @@ The **global cross-border payments & FX settlement market** is estimated at **$1
 
 ## 🔓 Open-Source GitHub Projects
 
-| Stars | Project | Description | Language | License |
+| GitHub_Stars | Project | Description | Language | License |
 |-------|---------|-------------|----------|---------|
 | [![TigerBeetle Stars](https://img.shields.io/github/stars/tigerbeetle/tigerbeetle?style=social&label=Stars&color=white)](https://github.com/tigerbeetle/tigerbeetle/stargazers) | **[TigerBeetle](https://github.com/tigerbeetle/tigerbeetle)** | High-throughput distributed financial accounting database for strict double-entry multi-currency clearing & deterministic settlement safety | Zig | Apache-2.0 |
 | [![Frankfurter Stars](https://img.shields.io/github/stars/lineofflight/frankfurter?style=social&label=Stars&color=white)](https://github.com/lineofflight/frankfurter/stargazers) | **[Frankfurter](https://github.com/lineofflight/frankfurter)** | Open-source exchange rate API aggregating daily/historical FX from 130+ central banks with Docker self-hosting | TypeScript | MIT |
@@ -60,7 +60,7 @@ The **global cross-border payments & FX settlement market** is estimated at **$1
 
 ### 🧩 Additional Strong Open-Source Libraries
 
-| Stars | Library | Description | Language |
+| GitHub_Stars | Library | Description | Language |
 |-------|---------|-------------|----------|
 | [![Dinero.js Stars](https://img.shields.io/github/stars/dinerojs/dinero.js?style=social&label=Stars&color=white)](https://github.com/dinerojs/dinero.js/stargazers) | **[Dinero.js](https://github.com/dinerojs/dinero.js)** | Immutable TypeScript/JS multi-currency monetary calculations, allocations, FX conversions | TypeScript |
 | [![MoneyPHP Stars](https://img.shields.io/github/stars/moneyphp/money?style=social&label=Stars&color=white)](https://github.com/moneyphp/money/stargazers) | **[MoneyPHP](https://github.com/moneyphp/money)** | Martin Fowler's Money pattern in PHP preventing floating-point FX rounding bugs | PHP |
@@ -76,7 +76,7 @@ The **global cross-border payments & FX settlement market** is estimated at **$1
 
 1. **Fork** the repo
 2. **Add/edit** entries in `README.md` (follow existing format)
-3. **Include**: name, link, 1–2 sentence description, category (SaaS / open-source), pricing/free tier (for SaaS), stars (for OSS)
+3. **Include**: name, link, 1–2 sentence description, category (SaaS / open-source), pricing/free tier (for SaaS), GitHub_Stars (for OSS)
 4. **Submit PR** with a short explanation
 
 ⭐ **Star the repo** if you find it useful!
