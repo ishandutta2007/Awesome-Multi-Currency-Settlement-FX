@@ -99,6 +99,19 @@ The **global cross-border payments & FX settlement market** is estimated at **$1
 
 ---
 
+## 🙏 Support
+
+If you find this curated list valuable for your fintech, treasury, or cross-border payment projects, please consider supporting it:
+
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to create your own customized version
+- 📢 **Share** it with your team, colleagues, or on social media
+- ☕ **Buy me a coffee** via [GitHub Sponsors](https://github.com/sponsors/ishandutta2007) — every contribution helps maintain and expand this resource
+
+Your support keeps this list updated, accurate, and useful for the community. Thank you! 💙
+
+---
+
 <p align="center">
   <strong>Made for fintech architects, treasury engineers, cross-border payment builders, and open-source developers.</strong><br>
   Let's make multi-currency settlement and foreign exchange infrastructure more open, transparent, and interoperable. 🚀
